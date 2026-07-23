@@ -1,2 +1,2 @@
-vless://568a2afa-64e9-4434-9290-2f680ac50c3d@files.zaminforoshi.ir:80?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#TU_80.%F0%9F%87%B9%F0%9F%87%B7
-vless://568a2afa-64e9-4434-9290-2f680ac50c3d@news.zaminforoshi.ir:443?security=reality&encryption=none&pbk=HqardTC1O0-x0Y2q7A9qF2jvUV-RxkuU7enuWv1WoBA&headerType=none&fp=firefox&spx=%2FIk3uAklm2rWqlP2&type=tcp&sni=play.google.com&sid=528cac#TU_R.443-%F0%9F%87%B9%F0%9F%87%B7
+vless://0e3804a2-0cce-411a-a459-a668f442c53d@buy.tanio.ir:443?security=reality&encryption=none&pbk=HcaTDC-cv7e7-shM2Q0dWDH81-BKOMRVILDqZByCnwc&headerType=none&fp=ios&spx=%2FY9zi6R1jx1LCYvG&type=tcp&sni=play.google.com&sid=98bd9f14#R-%F0%9F%87%B8%F0%9F%87%AA
+vless://0e3804a2-0cce-411a-a459-a668f442c53d@buy.tanio.ir:80?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#http-80-tcp-play%F0%9F%87%B8%F0%9F%87%AA
