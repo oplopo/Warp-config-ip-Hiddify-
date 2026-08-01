@@ -1,2 +1,2 @@
-vless://0e3804a2-0cce-411a-a459-a668f442c53d@buy.tanio.ir:443?security=reality&encryption=none&pbk=HcaTDC-cv7e7-shM2Q0dWDH81-BKOMRVILDqZByCnwc&headerType=none&fp=ios&spx=%2FY9zi6R1jx1LCYvG&type=tcp&sni=play.google.com&sid=98bd9f14#R-%F0%9F%87%B8%F0%9F%87%AA
-vless://0e3804a2-0cce-411a-a459-a668f442c53d@buy.tanio.ir:80?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#http-80-tcp-play%F0%9F%87%B8%F0%9F%87%AA
+vless://c4c0588b-c18a-4e24-aa1c-e68f5478a60d@cart.tanio.ir:11000?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=8c_ARGTFGvRIXQ9cuYKqw64YCqFzrw-IWl39-pph5U8&fp=chrome&spx=%2FdNnQVHfZUBYBpaJ&type=xhttp&sni=play.google.com&sid=b490a1#%F0%9F%87%BA%F0%9F%87%B2.R
+vless://c4c0588b-c18a-4e24-aa1c-e68f5478a60d@blog.tanio.ir:2082?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#http-tcp-play-%F0%9F%87%BA%F0%9F%87%B2
