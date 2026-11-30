@@ -1,1 +1,1 @@
-vless://703998f0-7713-40a3-9496-2207e87296ce@admin.luxaro.ir:8443?security=reality&encryption=none&pbk=9FTpeAlhEZFbw6NublRbPN27DtCplr8iopXMYLyXhR0&headerType=none&fp=firefox&spx=%2FLyPpe2uo9a9HxtB&type=tcp&sni=is1-ssl.mzstatic.com&sid=a96e5b#%D9%BE%D8%AE%D8%B4%20%D9%86%DA%A9%D9%86%DB%8C%D8%AF
+vless://7e980583-a7d6-4a3c-a80e-a358e88ce134@[2a12:5940:c7f5::2]:2052?security=none&seed=careers.irancell.ir&encryption=mlkem768x25519plus.native.0rtt.JmDENroYqhR9kmbhjPNar4pfsxrUz1efkcfpXQvnX1M&headerType=none&type=kcp#M_KCP
